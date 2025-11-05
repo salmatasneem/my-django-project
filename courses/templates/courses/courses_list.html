@@ -1,0 +1,15 @@
+<!-- course_list.html -->
+<!doctype html>
+<html>
+<head><title>Courses</title></head>
+<body>
+  <h1>Available Courses</h1>
+  <ul>
+    {% for c in courses %}
+      <li>{{ c.title }} — {{ c.instructor }}</li>
+    {% empty %}
+      <li>No courses yet.</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
